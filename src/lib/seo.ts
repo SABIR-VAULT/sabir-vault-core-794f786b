@@ -75,6 +75,17 @@ export const PAGE_SEO: Record<PagePath, PageSeo> = {
       published: "2026-11-27", modified: "2026-11-27",
     },
   },
+  "/insights/why-ai-agents-hit-corporate-wall": {
+    title: { en: "Why AI Agents Stall in Legacy ERP Systems | SABIR VAULT", ua: "Чому ШІ-агенти гальмують у корпоративному ІТ | SABIR VAULT" },
+    description: {
+      en: "90% of enterprise AI agent pilots fail due to write-access risk and missing APIs. How Read-Only Zero-Integration audits work safely on-premise.",
+      ua: "Чому 90% пілотів ШІ-агентів провалюються через права запису в 1С та відсутність API. Як безпечно запустити аудит у режимі Read-Only без інтеграцій.",
+    },
+    article: {
+      headline: { en: "The Enterprise AI Agent Dead End: Why Bots Stall on Legacy IT (and the Zero-Integration Way Out)", ua: "Тупик ШІ-агентів у бізнесі: чому нейромережі ламаються об реальну ІТ-інфраструктуру і як це обійти" },
+      published: "2026-11-27", modified: "2026-11-27",
+    },
+  },
   "/solutions/executive-copilot": {
     title: { en: "Executive Pre-Audit Copilot | SABIR VAULT", ua: "Виконавчий Pre-Audit Копілот | SABIR VAULT" },
     description: {
