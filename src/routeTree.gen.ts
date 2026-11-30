@@ -22,6 +22,7 @@ import { Route as InsightsBarcodeScannerWarehouseIllusionRouteImport } from './r
 import { Route as InsightsClaudeErpRetailIllusionRouteImport } from './routes/insights/claude-erp-retail-illusion'
 import { Route as InsightsFrankensteinSyndromeRouteImport } from './routes/insights/frankenstein-syndrome'
 import { Route as InsightsTamingLocalAiRouteImport } from './routes/insights/taming-local-ai'
+import { Route as InsightsWhyAiAgentsHitCorporateWallRouteImport } from './routes/insights/why-ai-agents-hit-corporate-wall'
 import { Route as SolutionsExecutiveCopilotRouteImport } from './routes/solutions/executive-copilot'
 import { Route as UaIndexRouteImport } from './routes/ua.index'
 import { Route as UaAgroRouteImport } from './routes/ua.agro'
@@ -36,6 +37,7 @@ import { Route as UaInsightsBarcodeScannerWarehouseIllusionRouteImport } from '.
 import { Route as UaInsightsClaudeErpRetailIllusionRouteImport } from './routes/ua.insights.claude-erp-retail-illusion'
 import { Route as UaInsightsFrankensteinSyndromeRouteImport } from './routes/ua.insights.frankenstein-syndrome'
 import { Route as UaInsightsTamingLocalAiRouteImport } from './routes/ua.insights.taming-local-ai'
+import { Route as UaInsightsWhyAiAgentsHitCorporateWallRouteImport } from './routes/ua.insights.why-ai-agents-hit-corporate-wall'
 import { Route as UaSolutionsExecutiveCopilotRouteImport } from './routes/ua.solutions.executive-copilot'
 
 const IndexRoute = IndexRouteImport.update({
@@ -106,6 +108,12 @@ const InsightsTamingLocalAiRoute = InsightsTamingLocalAiRouteImport.update({
   path: '/insights/taming-local-ai',
   getParentRoute: () => rootRouteImport,
 } as any)
+const InsightsWhyAiAgentsHitCorporateWallRoute =
+  InsightsWhyAiAgentsHitCorporateWallRouteImport.update({
+    id: '/insights/why-ai-agents-hit-corporate-wall',
+    path: '/insights/why-ai-agents-hit-corporate-wall',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const SolutionsExecutiveCopilotRoute =
   SolutionsExecutiveCopilotRouteImport.update({
     id: '/solutions/executive-copilot',
@@ -180,6 +188,12 @@ const UaInsightsTamingLocalAiRoute = UaInsightsTamingLocalAiRouteImport.update({
   path: '/ua/insights/taming-local-ai',
   getParentRoute: () => rootRouteImport,
 } as any)
+const UaInsightsWhyAiAgentsHitCorporateWallRoute =
+  UaInsightsWhyAiAgentsHitCorporateWallRouteImport.update({
+    id: '/ua/insights/why-ai-agents-hit-corporate-wall',
+    path: '/ua/insights/why-ai-agents-hit-corporate-wall',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const UaSolutionsExecutiveCopilotRoute =
   UaSolutionsExecutiveCopilotRouteImport.update({
     id: '/ua/solutions/executive-copilot',
@@ -200,6 +214,7 @@ export interface FileRoutesByFullPath {
   '/insights/claude-erp-retail-illusion': typeof InsightsClaudeErpRetailIllusionRoute
   '/insights/frankenstein-syndrome': typeof InsightsFrankensteinSyndromeRoute
   '/insights/taming-local-ai': typeof InsightsTamingLocalAiRoute
+  '/insights/why-ai-agents-hit-corporate-wall': typeof InsightsWhyAiAgentsHitCorporateWallRoute
   '/solutions/executive-copilot': typeof SolutionsExecutiveCopilotRoute
   '/ua/agro': typeof UaAgroRoute
   '/ua/cfo': typeof UaCfoRoute
@@ -214,6 +229,7 @@ export interface FileRoutesByFullPath {
   '/ua/insights/claude-erp-retail-illusion': typeof UaInsightsClaudeErpRetailIllusionRoute
   '/ua/insights/frankenstein-syndrome': typeof UaInsightsFrankensteinSyndromeRoute
   '/ua/insights/taming-local-ai': typeof UaInsightsTamingLocalAiRoute
+  '/ua/insights/why-ai-agents-hit-corporate-wall': typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
   '/ua/solutions/executive-copilot': typeof UaSolutionsExecutiveCopilotRoute
   '/ua/insights/': typeof UaInsightsIndexRoute
 }
@@ -230,6 +246,7 @@ export interface FileRoutesByTo {
   '/insights/claude-erp-retail-illusion': typeof InsightsClaudeErpRetailIllusionRoute
   '/insights/frankenstein-syndrome': typeof InsightsFrankensteinSyndromeRoute
   '/insights/taming-local-ai': typeof InsightsTamingLocalAiRoute
+  '/insights/why-ai-agents-hit-corporate-wall': typeof InsightsWhyAiAgentsHitCorporateWallRoute
   '/solutions/executive-copilot': typeof SolutionsExecutiveCopilotRoute
   '/ua/agro': typeof UaAgroRoute
   '/ua/cfo': typeof UaCfoRoute
@@ -244,6 +261,7 @@ export interface FileRoutesByTo {
   '/ua/insights/claude-erp-retail-illusion': typeof UaInsightsClaudeErpRetailIllusionRoute
   '/ua/insights/frankenstein-syndrome': typeof UaInsightsFrankensteinSyndromeRoute
   '/ua/insights/taming-local-ai': typeof UaInsightsTamingLocalAiRoute
+  '/ua/insights/why-ai-agents-hit-corporate-wall': typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
   '/ua/solutions/executive-copilot': typeof UaSolutionsExecutiveCopilotRoute
   '/ua/insights': typeof UaInsightsIndexRoute
 }
@@ -261,6 +279,7 @@ export interface FileRoutesById {
   '/insights/claude-erp-retail-illusion': typeof InsightsClaudeErpRetailIllusionRoute
   '/insights/frankenstein-syndrome': typeof InsightsFrankensteinSyndromeRoute
   '/insights/taming-local-ai': typeof InsightsTamingLocalAiRoute
+  '/insights/why-ai-agents-hit-corporate-wall': typeof InsightsWhyAiAgentsHitCorporateWallRoute
   '/solutions/executive-copilot': typeof SolutionsExecutiveCopilotRoute
   '/ua/agro': typeof UaAgroRoute
   '/ua/cfo': typeof UaCfoRoute
@@ -275,6 +294,7 @@ export interface FileRoutesById {
   '/ua/insights/claude-erp-retail-illusion': typeof UaInsightsClaudeErpRetailIllusionRoute
   '/ua/insights/frankenstein-syndrome': typeof UaInsightsFrankensteinSyndromeRoute
   '/ua/insights/taming-local-ai': typeof UaInsightsTamingLocalAiRoute
+  '/ua/insights/why-ai-agents-hit-corporate-wall': typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
   '/ua/solutions/executive-copilot': typeof UaSolutionsExecutiveCopilotRoute
   '/ua/insights/': typeof UaInsightsIndexRoute
 }
@@ -293,6 +313,7 @@ export interface FileRouteTypes {
     | '/insights/claude-erp-retail-illusion'
     | '/insights/frankenstein-syndrome'
     | '/insights/taming-local-ai'
+    | '/insights/why-ai-agents-hit-corporate-wall'
     | '/solutions/executive-copilot'
     | '/ua/agro'
     | '/ua/cfo'
@@ -307,6 +328,7 @@ export interface FileRouteTypes {
     | '/ua/insights/claude-erp-retail-illusion'
     | '/ua/insights/frankenstein-syndrome'
     | '/ua/insights/taming-local-ai'
+    | '/ua/insights/why-ai-agents-hit-corporate-wall'
     | '/ua/solutions/executive-copilot'
     | '/ua/insights/'
   fileRoutesByTo: FileRoutesByTo
@@ -323,6 +345,7 @@ export interface FileRouteTypes {
     | '/insights/claude-erp-retail-illusion'
     | '/insights/frankenstein-syndrome'
     | '/insights/taming-local-ai'
+    | '/insights/why-ai-agents-hit-corporate-wall'
     | '/solutions/executive-copilot'
     | '/ua/agro'
     | '/ua/cfo'
@@ -337,6 +360,7 @@ export interface FileRouteTypes {
     | '/ua/insights/claude-erp-retail-illusion'
     | '/ua/insights/frankenstein-syndrome'
     | '/ua/insights/taming-local-ai'
+    | '/ua/insights/why-ai-agents-hit-corporate-wall'
     | '/ua/solutions/executive-copilot'
     | '/ua/insights'
   id:
@@ -353,6 +377,7 @@ export interface FileRouteTypes {
     | '/insights/claude-erp-retail-illusion'
     | '/insights/frankenstein-syndrome'
     | '/insights/taming-local-ai'
+    | '/insights/why-ai-agents-hit-corporate-wall'
     | '/solutions/executive-copilot'
     | '/ua/agro'
     | '/ua/cfo'
@@ -367,6 +392,7 @@ export interface FileRouteTypes {
     | '/ua/insights/claude-erp-retail-illusion'
     | '/ua/insights/frankenstein-syndrome'
     | '/ua/insights/taming-local-ai'
+    | '/ua/insights/why-ai-agents-hit-corporate-wall'
     | '/ua/solutions/executive-copilot'
     | '/ua/insights/'
   fileRoutesById: FileRoutesById
@@ -384,6 +410,7 @@ export interface RootRouteChildren {
   InsightsClaudeErpRetailIllusionRoute: typeof InsightsClaudeErpRetailIllusionRoute
   InsightsFrankensteinSyndromeRoute: typeof InsightsFrankensteinSyndromeRoute
   InsightsTamingLocalAiRoute: typeof InsightsTamingLocalAiRoute
+  InsightsWhyAiAgentsHitCorporateWallRoute: typeof InsightsWhyAiAgentsHitCorporateWallRoute
   SolutionsExecutiveCopilotRoute: typeof SolutionsExecutiveCopilotRoute
   UaAgroRoute: typeof UaAgroRoute
   UaCfoRoute: typeof UaCfoRoute
@@ -398,6 +425,7 @@ export interface RootRouteChildren {
   UaInsightsClaudeErpRetailIllusionRoute: typeof UaInsightsClaudeErpRetailIllusionRoute
   UaInsightsFrankensteinSyndromeRoute: typeof UaInsightsFrankensteinSyndromeRoute
   UaInsightsTamingLocalAiRoute: typeof UaInsightsTamingLocalAiRoute
+  UaInsightsWhyAiAgentsHitCorporateWallRoute: typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
   UaSolutionsExecutiveCopilotRoute: typeof UaSolutionsExecutiveCopilotRoute
   UaInsightsIndexRoute: typeof UaInsightsIndexRoute
 }
@@ -493,6 +521,13 @@ declare module '@tanstack/react-router' {
       path: '/insights/taming-local-ai'
       fullPath: '/insights/taming-local-ai'
       preLoaderRoute: typeof InsightsTamingLocalAiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/insights/why-ai-agents-hit-corporate-wall': {
+      id: '/insights/why-ai-agents-hit-corporate-wall'
+      path: '/insights/why-ai-agents-hit-corporate-wall'
+      fullPath: '/insights/why-ai-agents-hit-corporate-wall'
+      preLoaderRoute: typeof InsightsWhyAiAgentsHitCorporateWallRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/solutions/executive-copilot': {
@@ -593,6 +628,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UaInsightsTamingLocalAiRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ua/insights/why-ai-agents-hit-corporate-wall': {
+      id: '/ua/insights/why-ai-agents-hit-corporate-wall'
+      path: '/ua/insights/why-ai-agents-hit-corporate-wall'
+      fullPath: '/ua/insights/why-ai-agents-hit-corporate-wall'
+      preLoaderRoute: typeof UaInsightsWhyAiAgentsHitCorporateWallRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ua/solutions/executive-copilot': {
       id: '/ua/solutions/executive-copilot'
       path: '/ua/solutions/executive-copilot'
@@ -617,6 +659,8 @@ const rootRouteChildren: RootRouteChildren = {
   InsightsClaudeErpRetailIllusionRoute: InsightsClaudeErpRetailIllusionRoute,
   InsightsFrankensteinSyndromeRoute: InsightsFrankensteinSyndromeRoute,
   InsightsTamingLocalAiRoute: InsightsTamingLocalAiRoute,
+  InsightsWhyAiAgentsHitCorporateWallRoute:
+    InsightsWhyAiAgentsHitCorporateWallRoute,
   SolutionsExecutiveCopilotRoute: SolutionsExecutiveCopilotRoute,
   UaAgroRoute: UaAgroRoute,
   UaCfoRoute: UaCfoRoute,
@@ -633,6 +677,8 @@ const rootRouteChildren: RootRouteChildren = {
     UaInsightsClaudeErpRetailIllusionRoute,
   UaInsightsFrankensteinSyndromeRoute: UaInsightsFrankensteinSyndromeRoute,
   UaInsightsTamingLocalAiRoute: UaInsightsTamingLocalAiRoute,
+  UaInsightsWhyAiAgentsHitCorporateWallRoute:
+    UaInsightsWhyAiAgentsHitCorporateWallRoute,
   UaSolutionsExecutiveCopilotRoute: UaSolutionsExecutiveCopilotRoute,
   UaInsightsIndexRoute: UaInsightsIndexRoute,
 }
