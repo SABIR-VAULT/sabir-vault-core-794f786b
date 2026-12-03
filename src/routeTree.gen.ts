@@ -20,6 +20,7 @@ import { Route as WhitepaperRouteImport } from './routes/whitepaper'
 import { Route as InsightsIndexRouteImport } from './routes/insights/index'
 import { Route as InsightsBarcodeScannerWarehouseIllusionRouteImport } from './routes/insights/barcode-scanner-warehouse-illusion'
 import { Route as InsightsClaudeErpRetailIllusionRouteImport } from './routes/insights/claude-erp-retail-illusion'
+import { Route as InsightsDeathOfDashboardsRouteImport } from './routes/insights/death-of-dashboards'
 import { Route as InsightsFrankensteinSyndromeRouteImport } from './routes/insights/frankenstein-syndrome'
 import { Route as InsightsTamingLocalAiRouteImport } from './routes/insights/taming-local-ai'
 import { Route as InsightsWhyAiAgentsHitCorporateWallRouteImport } from './routes/insights/why-ai-agents-hit-corporate-wall'
@@ -35,6 +36,7 @@ import { Route as UaWhitepaperRouteImport } from './routes/ua.whitepaper'
 import { Route as UaInsightsIndexRouteImport } from './routes/ua.insights.index'
 import { Route as UaInsightsBarcodeScannerWarehouseIllusionRouteImport } from './routes/ua.insights.barcode-scanner-warehouse-illusion'
 import { Route as UaInsightsClaudeErpRetailIllusionRouteImport } from './routes/ua.insights.claude-erp-retail-illusion'
+import { Route as UaInsightsDeathOfDashboardsRouteImport } from './routes/ua.insights.death-of-dashboards'
 import { Route as UaInsightsFrankensteinSyndromeRouteImport } from './routes/ua.insights.frankenstein-syndrome'
 import { Route as UaInsightsTamingLocalAiRouteImport } from './routes/ua.insights.taming-local-ai'
 import { Route as UaInsightsWhyAiAgentsHitCorporateWallRouteImport } from './routes/ua.insights.why-ai-agents-hit-corporate-wall'
@@ -95,6 +97,12 @@ const InsightsClaudeErpRetailIllusionRoute =
   InsightsClaudeErpRetailIllusionRouteImport.update({
     id: '/insights/claude-erp-retail-illusion',
     path: '/insights/claude-erp-retail-illusion',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InsightsDeathOfDashboardsRoute =
+  InsightsDeathOfDashboardsRouteImport.update({
+    id: '/insights/death-of-dashboards',
+    path: '/insights/death-of-dashboards',
     getParentRoute: () => rootRouteImport,
   } as any)
 const InsightsFrankensteinSyndromeRoute =
@@ -177,6 +185,12 @@ const UaInsightsClaudeErpRetailIllusionRoute =
     path: '/ua/insights/claude-erp-retail-illusion',
     getParentRoute: () => rootRouteImport,
   } as any)
+const UaInsightsDeathOfDashboardsRoute =
+  UaInsightsDeathOfDashboardsRouteImport.update({
+    id: '/ua/insights/death-of-dashboards',
+    path: '/ua/insights/death-of-dashboards',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const UaInsightsFrankensteinSyndromeRoute =
   UaInsightsFrankensteinSyndromeRouteImport.update({
     id: '/ua/insights/frankenstein-syndrome',
@@ -212,6 +226,7 @@ export interface FileRoutesByFullPath {
   '/whitepaper': typeof WhitepaperRoute
   '/insights/barcode-scanner-warehouse-illusion': typeof InsightsBarcodeScannerWarehouseIllusionRoute
   '/insights/claude-erp-retail-illusion': typeof InsightsClaudeErpRetailIllusionRoute
+  '/insights/death-of-dashboards': typeof InsightsDeathOfDashboardsRoute
   '/insights/frankenstein-syndrome': typeof InsightsFrankensteinSyndromeRoute
   '/insights/taming-local-ai': typeof InsightsTamingLocalAiRoute
   '/insights/why-ai-agents-hit-corporate-wall': typeof InsightsWhyAiAgentsHitCorporateWallRoute
@@ -227,6 +242,7 @@ export interface FileRoutesByFullPath {
   '/ua/': typeof UaIndexRoute
   '/ua/insights/barcode-scanner-warehouse-illusion': typeof UaInsightsBarcodeScannerWarehouseIllusionRoute
   '/ua/insights/claude-erp-retail-illusion': typeof UaInsightsClaudeErpRetailIllusionRoute
+  '/ua/insights/death-of-dashboards': typeof UaInsightsDeathOfDashboardsRoute
   '/ua/insights/frankenstein-syndrome': typeof UaInsightsFrankensteinSyndromeRoute
   '/ua/insights/taming-local-ai': typeof UaInsightsTamingLocalAiRoute
   '/ua/insights/why-ai-agents-hit-corporate-wall': typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
@@ -244,6 +260,7 @@ export interface FileRoutesByTo {
   '/whitepaper': typeof WhitepaperRoute
   '/insights/barcode-scanner-warehouse-illusion': typeof InsightsBarcodeScannerWarehouseIllusionRoute
   '/insights/claude-erp-retail-illusion': typeof InsightsClaudeErpRetailIllusionRoute
+  '/insights/death-of-dashboards': typeof InsightsDeathOfDashboardsRoute
   '/insights/frankenstein-syndrome': typeof InsightsFrankensteinSyndromeRoute
   '/insights/taming-local-ai': typeof InsightsTamingLocalAiRoute
   '/insights/why-ai-agents-hit-corporate-wall': typeof InsightsWhyAiAgentsHitCorporateWallRoute
@@ -259,6 +276,7 @@ export interface FileRoutesByTo {
   '/ua': typeof UaIndexRoute
   '/ua/insights/barcode-scanner-warehouse-illusion': typeof UaInsightsBarcodeScannerWarehouseIllusionRoute
   '/ua/insights/claude-erp-retail-illusion': typeof UaInsightsClaudeErpRetailIllusionRoute
+  '/ua/insights/death-of-dashboards': typeof UaInsightsDeathOfDashboardsRoute
   '/ua/insights/frankenstein-syndrome': typeof UaInsightsFrankensteinSyndromeRoute
   '/ua/insights/taming-local-ai': typeof UaInsightsTamingLocalAiRoute
   '/ua/insights/why-ai-agents-hit-corporate-wall': typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
@@ -277,6 +295,7 @@ export interface FileRoutesById {
   '/whitepaper': typeof WhitepaperRoute
   '/insights/barcode-scanner-warehouse-illusion': typeof InsightsBarcodeScannerWarehouseIllusionRoute
   '/insights/claude-erp-retail-illusion': typeof InsightsClaudeErpRetailIllusionRoute
+  '/insights/death-of-dashboards': typeof InsightsDeathOfDashboardsRoute
   '/insights/frankenstein-syndrome': typeof InsightsFrankensteinSyndromeRoute
   '/insights/taming-local-ai': typeof InsightsTamingLocalAiRoute
   '/insights/why-ai-agents-hit-corporate-wall': typeof InsightsWhyAiAgentsHitCorporateWallRoute
@@ -292,6 +311,7 @@ export interface FileRoutesById {
   '/ua/': typeof UaIndexRoute
   '/ua/insights/barcode-scanner-warehouse-illusion': typeof UaInsightsBarcodeScannerWarehouseIllusionRoute
   '/ua/insights/claude-erp-retail-illusion': typeof UaInsightsClaudeErpRetailIllusionRoute
+  '/ua/insights/death-of-dashboards': typeof UaInsightsDeathOfDashboardsRoute
   '/ua/insights/frankenstein-syndrome': typeof UaInsightsFrankensteinSyndromeRoute
   '/ua/insights/taming-local-ai': typeof UaInsightsTamingLocalAiRoute
   '/ua/insights/why-ai-agents-hit-corporate-wall': typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
@@ -311,6 +331,7 @@ export interface FileRouteTypes {
     | '/whitepaper'
     | '/insights/barcode-scanner-warehouse-illusion'
     | '/insights/claude-erp-retail-illusion'
+    | '/insights/death-of-dashboards'
     | '/insights/frankenstein-syndrome'
     | '/insights/taming-local-ai'
     | '/insights/why-ai-agents-hit-corporate-wall'
@@ -326,6 +347,7 @@ export interface FileRouteTypes {
     | '/ua/'
     | '/ua/insights/barcode-scanner-warehouse-illusion'
     | '/ua/insights/claude-erp-retail-illusion'
+    | '/ua/insights/death-of-dashboards'
     | '/ua/insights/frankenstein-syndrome'
     | '/ua/insights/taming-local-ai'
     | '/ua/insights/why-ai-agents-hit-corporate-wall'
@@ -343,6 +365,7 @@ export interface FileRouteTypes {
     | '/whitepaper'
     | '/insights/barcode-scanner-warehouse-illusion'
     | '/insights/claude-erp-retail-illusion'
+    | '/insights/death-of-dashboards'
     | '/insights/frankenstein-syndrome'
     | '/insights/taming-local-ai'
     | '/insights/why-ai-agents-hit-corporate-wall'
@@ -358,6 +381,7 @@ export interface FileRouteTypes {
     | '/ua'
     | '/ua/insights/barcode-scanner-warehouse-illusion'
     | '/ua/insights/claude-erp-retail-illusion'
+    | '/ua/insights/death-of-dashboards'
     | '/ua/insights/frankenstein-syndrome'
     | '/ua/insights/taming-local-ai'
     | '/ua/insights/why-ai-agents-hit-corporate-wall'
@@ -375,6 +399,7 @@ export interface FileRouteTypes {
     | '/whitepaper'
     | '/insights/barcode-scanner-warehouse-illusion'
     | '/insights/claude-erp-retail-illusion'
+    | '/insights/death-of-dashboards'
     | '/insights/frankenstein-syndrome'
     | '/insights/taming-local-ai'
     | '/insights/why-ai-agents-hit-corporate-wall'
@@ -390,6 +415,7 @@ export interface FileRouteTypes {
     | '/ua/'
     | '/ua/insights/barcode-scanner-warehouse-illusion'
     | '/ua/insights/claude-erp-retail-illusion'
+    | '/ua/insights/death-of-dashboards'
     | '/ua/insights/frankenstein-syndrome'
     | '/ua/insights/taming-local-ai'
     | '/ua/insights/why-ai-agents-hit-corporate-wall'
@@ -408,6 +434,7 @@ export interface RootRouteChildren {
   WhitepaperRoute: typeof WhitepaperRoute
   InsightsBarcodeScannerWarehouseIllusionRoute: typeof InsightsBarcodeScannerWarehouseIllusionRoute
   InsightsClaudeErpRetailIllusionRoute: typeof InsightsClaudeErpRetailIllusionRoute
+  InsightsDeathOfDashboardsRoute: typeof InsightsDeathOfDashboardsRoute
   InsightsFrankensteinSyndromeRoute: typeof InsightsFrankensteinSyndromeRoute
   InsightsTamingLocalAiRoute: typeof InsightsTamingLocalAiRoute
   InsightsWhyAiAgentsHitCorporateWallRoute: typeof InsightsWhyAiAgentsHitCorporateWallRoute
@@ -423,6 +450,7 @@ export interface RootRouteChildren {
   UaIndexRoute: typeof UaIndexRoute
   UaInsightsBarcodeScannerWarehouseIllusionRoute: typeof UaInsightsBarcodeScannerWarehouseIllusionRoute
   UaInsightsClaudeErpRetailIllusionRoute: typeof UaInsightsClaudeErpRetailIllusionRoute
+  UaInsightsDeathOfDashboardsRoute: typeof UaInsightsDeathOfDashboardsRoute
   UaInsightsFrankensteinSyndromeRoute: typeof UaInsightsFrankensteinSyndromeRoute
   UaInsightsTamingLocalAiRoute: typeof UaInsightsTamingLocalAiRoute
   UaInsightsWhyAiAgentsHitCorporateWallRoute: typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
@@ -507,6 +535,13 @@ declare module '@tanstack/react-router' {
       path: '/insights/claude-erp-retail-illusion'
       fullPath: '/insights/claude-erp-retail-illusion'
       preLoaderRoute: typeof InsightsClaudeErpRetailIllusionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/insights/death-of-dashboards': {
+      id: '/insights/death-of-dashboards'
+      path: '/insights/death-of-dashboards'
+      fullPath: '/insights/death-of-dashboards'
+      preLoaderRoute: typeof InsightsDeathOfDashboardsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/insights/frankenstein-syndrome': {
@@ -614,6 +649,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UaInsightsClaudeErpRetailIllusionRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ua/insights/death-of-dashboards': {
+      id: '/ua/insights/death-of-dashboards'
+      path: '/ua/insights/death-of-dashboards'
+      fullPath: '/ua/insights/death-of-dashboards'
+      preLoaderRoute: typeof UaInsightsDeathOfDashboardsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ua/insights/frankenstein-syndrome': {
       id: '/ua/insights/frankenstein-syndrome'
       path: '/ua/insights/frankenstein-syndrome'
@@ -657,6 +699,7 @@ const rootRouteChildren: RootRouteChildren = {
   InsightsBarcodeScannerWarehouseIllusionRoute:
     InsightsBarcodeScannerWarehouseIllusionRoute,
   InsightsClaudeErpRetailIllusionRoute: InsightsClaudeErpRetailIllusionRoute,
+  InsightsDeathOfDashboardsRoute: InsightsDeathOfDashboardsRoute,
   InsightsFrankensteinSyndromeRoute: InsightsFrankensteinSyndromeRoute,
   InsightsTamingLocalAiRoute: InsightsTamingLocalAiRoute,
   InsightsWhyAiAgentsHitCorporateWallRoute:
@@ -675,6 +718,7 @@ const rootRouteChildren: RootRouteChildren = {
     UaInsightsBarcodeScannerWarehouseIllusionRoute,
   UaInsightsClaudeErpRetailIllusionRoute:
     UaInsightsClaudeErpRetailIllusionRoute,
+  UaInsightsDeathOfDashboardsRoute: UaInsightsDeathOfDashboardsRoute,
   UaInsightsFrankensteinSyndromeRoute: UaInsightsFrankensteinSyndromeRoute,
   UaInsightsTamingLocalAiRoute: UaInsightsTamingLocalAiRoute,
   UaInsightsWhyAiAgentsHitCorporateWallRoute:

@@ -86,6 +86,17 @@ export const PAGE_SEO: Record<PagePath, PageSeo> = {
       published: "2026-11-27", modified: "2026-11-27",
     },
   },
+  "/insights/death-of-dashboards": {
+    title: { en: "The Death of Dashboards: Why PowerBI Is Being Replaced", ua: "Смерть дашбордів: чому ера PowerBI закінчується в AI-епоху" },
+    description: {
+      en: "Traditional BI dashboards drown executives in charts while hiding financial fraud. Learn how event-driven exception management replaces static reports.",
+      ua: "Класичні BI-дашборди перевантажують керівників графіками та маскують фінансові аномалії. Як подієве управління відхиленнями замінює пасивні звіти.",
+    },
+    article: {
+      headline: { en: "The Death of Dashboards: Why PowerBI Is Being Replaced in an AI-First Era", ua: "Смерть дашбордів: чому ера PowerBI закінчується і що приходить їй на зміну в AI-майбутньому" },
+      published: "2026-12-03", modified: "2026-12-03",
+    },
+  },
   "/solutions/executive-copilot": {
     title: { en: "Executive Pre-Audit Copilot | SABIR VAULT", ua: "Виконавчий Pre-Audit Копілот | SABIR VAULT" },
     description: {

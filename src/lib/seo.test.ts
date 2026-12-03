@@ -14,6 +14,13 @@ test("AI agents article publication and modification dates are November 27, 2026
   assert.equal(article?.modified, "2026-11-27");
 });
 
+test("dashboards article is published December 3, 2026 with the exact requested titles", () => {
+  const seo = PAGE_SEO["/insights/death-of-dashboards"];
+  assert.equal(seo.article?.published, "2026-12-03");
+  assert.equal(seo.title.en, "The Death of Dashboards: Why PowerBI Is Being Replaced");
+  assert.equal(seo.title.ua, "Смерть дашбордів: чому ера PowerBI закінчується в AI-епоху");
+});
+
 test("warehouse article structured data uses the requested language and dates on both leaves", () => {
   for (const lang of ["en", "ua"] as const) {
     const head = pageHead("/insights/barcode-scanner-warehouse-illusion", lang);

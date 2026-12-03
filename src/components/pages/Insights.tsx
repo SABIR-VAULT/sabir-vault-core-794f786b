@@ -18,6 +18,18 @@ export default function InsightsPage() {
       </div></div></section>
       <section className="mx-auto max-w-7xl px-6 py-24">
         <div className="grid gap-6 lg:grid-cols-2">
+        <Link to="/insights/death-of-dashboards" className="group glass glass-hover block rounded-2xl p-8 md:p-10 lg:col-span-2">
+          <article>
+            <div className="flex flex-wrap items-center gap-3 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+              <span className="rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-primary">{t(bi("BI & Executive Strategy","BI та стратегія управління"))}</span>
+              <span className="inline-flex items-center gap-1.5"><Clock size={14} strokeWidth={1.5}/>{t(bi("6 min read","6 хв читання"))}</span>
+              <span className="inline-flex items-center gap-1.5"><Calendar size={14} strokeWidth={1.5}/>{t(bi("December 2026","Грудень 2026"))}</span>
+            </div>
+            <h2 className="mt-6 max-w-4xl font-display text-2xl font-semibold leading-snug text-foreground">{t(bi("The Death of Dashboards: Why PowerBI Is Being Replaced in an AI-First Era","Смерть дашбордів: чому ера PowerBI закінчується і що приходить їй на зміну в AI-майбутньому"))}</h2>
+            <p className="mt-5 max-w-3xl text-base leading-relaxed text-muted-foreground">{t(bi("Traditional BI dashboards drown executives in charts while hiding financial fraud. How event-driven exception management replaces static reports.","Класичні BI-дашборди перевантажують керівників графіками та маскують фінансові аномалії. Як подієве управління відхиленнями замінює пасивні звіти."))}</p>
+            <span className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-primary">{t(bi("Read Article","Читати статтю"))}<ArrowRight size={16} className="transition-transform group-hover:translate-x-1"/></span>
+          </article>
+        </Link>
         <Link to="/insights/why-ai-agents-hit-corporate-wall" className="group glass glass-hover block rounded-2xl p-8 md:p-10 lg:col-span-2">
           <article>
             <div className="flex flex-wrap items-center gap-3 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
