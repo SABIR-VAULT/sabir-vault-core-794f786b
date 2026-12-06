@@ -2,6 +2,20 @@ import { test } from "node:test";
 import { strict as assert } from "node:assert";
 import { PAGE_SEO, pageHead } from "./seo";
 
+test("legal software is published December 6, 2026 on both localized leaves", () => {
+  for (const lang of ["en", "ua"] as const) {
+    const head = pageHead("/solutions/legal-assistant", lang);
+    const script = head.scripts.find(entry => entry.type === "application/ld+json");
+    assert.ok(script);
+    const schema = JSON.parse(script.children);
+    assert.equal(schema.datePublished, "2026-12-06");
+    assert.equal(schema.operatingSystem, "Windows, macOS");
+    assert.equal(schema.applicationCategory, "BusinessApplication");
+    assert.equal(schema.url, `https://sabirvault.com${lang === "ua" ? "/ua" : ""}/solutions/legal-assistant`);
+    assert.equal(schema.inLanguage, lang === "ua" ? "uk" : "en");
+  }
+});
+
 test("warehouse article publication and modification dates are November 27, 2026", () => {
   const article = PAGE_SEO["/insights/barcode-scanner-warehouse-illusion"].article;
   assert.equal(article?.published, "2026-11-27");

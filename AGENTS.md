@@ -17,3 +17,5 @@
 - Centralize paired leaf metadata and article dates in `src/lib/seo.ts`; this keeps canonicals, hreflang, and localized structured data consistent.
 - Preserve existing page-specific sitemap dates; omit new dates unless a page-specific content timestamp is supplied, so build times never masquerade as content changes.
 - Scope article-specific color overrides to a page class in global CSS; semantic utilities then honor the brief without changing the existing site's theme.
+
+- Keep the legal product copy in a bilingual browser-safe module and its dedicated three-field demo form on the shared page; this preserves jurisdiction-specific positioning without changing other inquiry forms.

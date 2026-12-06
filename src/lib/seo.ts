@@ -97,6 +97,13 @@ export const PAGE_SEO: Record<PagePath, PageSeo> = {
       published: "2026-12-03", modified: "2026-12-03",
     },
   },
+  "/solutions/legal-assistant": {
+    title: { en: "On-Premise Legal Audit & Drafting Engine | SABIR VAULT", ua: "Локальний помічник юриста та ревізор позовів | SABIR VAULT" },
+    description: {
+      en: "Custom on-premise legal audit engine for law firms and corporate counsel. Verify filings against local statutes and draft securely with zero leaks.",
+      ua: "Перевіряйте старі позови Word за 2 секунди за чинною базою законів, знаходьте актуальну практику суду та готуйте документи локально на ноутбуці.",
+    },
+  },
   "/solutions/executive-copilot": {
     title: { en: "Executive Pre-Audit Copilot | SABIR VAULT", ua: "Виконавчий Pre-Audit Копілот | SABIR VAULT" },
     description: {
@@ -216,6 +223,16 @@ export function pageHead(path: PagePath, lang: Lang) {
       description, inLanguage: schemaLang, datePublished: data.article.published,
       dateModified: data.article.modified, mainEntityOfPage: url,
       author: { "@type": "Person", "@id": founderId, name: "Sabir Dushayev", jobTitle: "Lead Systems Architect" },
+      publisher: { "@type": "Organization", "@id": organizationId, name: "SABIR VAULT" },
+    });
+  }
+  if (path === "/solutions/legal-assistant") {
+    addSchema({
+      "@context": "https://schema.org", "@type": "SoftwareApplication",
+      "@id": `${url}#software`, name: title, description, url, inLanguage: schemaLang,
+      applicationCategory: "BusinessApplication", operatingSystem: "Windows, macOS",
+      datePublished: "2026-12-06",
+      author: { "@type": "Person", "@id": founderId, name: "Sabir Dushayev" },
       publisher: { "@type": "Organization", "@id": organizationId, name: "SABIR VAULT" },
     });
   }

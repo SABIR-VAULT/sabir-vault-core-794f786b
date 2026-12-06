@@ -52,3 +52,8 @@
 
 ## Fifth article
 - [x] Add fifth bilingual article (AI agents corporate wall) with EN and /ua pages, hub card, sitemap and llms.txt
+
+## Legal audit and drafting product page
+- [ ] Build both language pages with all six sections and dedicated demo form
+- [ ] Add bilingual navigation, metadata, sitemap dates and AI discovery entries
+- [ ] Verify desktop/mobile layout, language switching and contact flow; save to repository

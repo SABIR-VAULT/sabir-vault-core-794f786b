@@ -137,3 +137,17 @@ html, body {
   --ring: #00F0FF;
   --cyan: #00F0FF;
 }
+
+/* Legal product tokens preserve the site's other solution themes. */
+.legal-product {
+  --background: #0B0C10;
+  --card: #13151B;
+  --popover: #13151B;
+  --border: #1E222D;
+  --input: #1E222D;
+  --primary: #00F0FF;
+  --accent: #00F0FF;
+  --ring: #00F0FF;
+  --cyan: #00F0FF;
+}
+.legal-product table { overflow-wrap: anywhere; }

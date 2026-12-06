@@ -2,7 +2,7 @@ export const SITE_ORIGIN = "https://sabirvault.com";
 
 export const PAGE_PATHS = [
   "/", "/insights", "/insights/frankenstein-syndrome", "/insights/taming-local-ai",
-  "/insights/claude-erp-retail-illusion", "/insights/barcode-scanner-warehouse-illusion", "/insights/why-ai-agents-hit-corporate-wall", "/insights/death-of-dashboards", "/solutions/executive-copilot",
+  "/insights/claude-erp-retail-illusion", "/insights/barcode-scanner-warehouse-illusion", "/insights/why-ai-agents-hit-corporate-wall", "/insights/death-of-dashboards", "/solutions/executive-copilot", "/solutions/legal-assistant",
   "/cfo", "/logistics", "/agro", "/memory", "/security-service", "/whitepaper", "/privacy",
 ] as const;
 
@@ -20,6 +20,7 @@ const mirrors = {
   "/insights/barcode-scanner-warehouse-illusion": "/ua/insights/barcode-scanner-warehouse-illusion",
   "/insights/why-ai-agents-hit-corporate-wall": "/ua/insights/why-ai-agents-hit-corporate-wall",
   "/insights/death-of-dashboards": "/ua/insights/death-of-dashboards",
+  "/solutions/legal-assistant": "/ua/solutions/legal-assistant",
   "/solutions/executive-copilot": "/ua/solutions/executive-copilot",
   "/cfo": "/ua/cfo", "/logistics": "/ua/logistics", "/agro": "/ua/agro",
   "/memory": "/ua/memory", "/security-service": "/ua/security-service",
