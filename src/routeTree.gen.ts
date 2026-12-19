@@ -26,6 +26,7 @@ import { Route as InsightsTamingLocalAiRouteImport } from './routes/insights/tam
 import { Route as InsightsWhyAiAgentsHitCorporateWallRouteImport } from './routes/insights/why-ai-agents-hit-corporate-wall'
 import { Route as SolutionsExecutiveCopilotRouteImport } from './routes/solutions/executive-copilot'
 import { Route as SolutionsLegalAssistantRouteImport } from './routes/solutions/legal-assistant'
+import { Route as SolutionsLocalPreCheckRouteImport } from './routes/solutions/local-pre-check'
 import { Route as UaIndexRouteImport } from './routes/ua.index'
 import { Route as UaAgroRouteImport } from './routes/ua.agro'
 import { Route as UaCfoRouteImport } from './routes/ua.cfo'
@@ -43,6 +44,7 @@ import { Route as UaInsightsTamingLocalAiRouteImport } from './routes/ua.insight
 import { Route as UaInsightsWhyAiAgentsHitCorporateWallRouteImport } from './routes/ua.insights.why-ai-agents-hit-corporate-wall'
 import { Route as UaSolutionsExecutiveCopilotRouteImport } from './routes/ua.solutions.executive-copilot'
 import { Route as UaSolutionsLegalAssistantRouteImport } from './routes/ua.solutions.legal-assistant'
+import { Route as UaSolutionsLocalPreCheckRouteImport } from './routes/ua.solutions.local-pre-check'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -133,6 +135,11 @@ const SolutionsExecutiveCopilotRoute =
 const SolutionsLegalAssistantRoute = SolutionsLegalAssistantRouteImport.update({
   id: '/solutions/legal-assistant',
   path: '/solutions/legal-assistant',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SolutionsLocalPreCheckRoute = SolutionsLocalPreCheckRouteImport.update({
+  id: '/solutions/local-pre-check',
+  path: '/solutions/local-pre-check',
   getParentRoute: () => rootRouteImport,
 } as any)
 const UaIndexRoute = UaIndexRouteImport.update({
@@ -227,6 +234,12 @@ const UaSolutionsLegalAssistantRoute =
     path: '/ua/solutions/legal-assistant',
     getParentRoute: () => rootRouteImport,
   } as any)
+const UaSolutionsLocalPreCheckRoute =
+  UaSolutionsLocalPreCheckRouteImport.update({
+    id: '/ua/solutions/local-pre-check',
+    path: '/ua/solutions/local-pre-check',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -245,6 +258,7 @@ export interface FileRoutesByFullPath {
   '/insights/why-ai-agents-hit-corporate-wall': typeof InsightsWhyAiAgentsHitCorporateWallRoute
   '/solutions/executive-copilot': typeof SolutionsExecutiveCopilotRoute
   '/solutions/legal-assistant': typeof SolutionsLegalAssistantRoute
+  '/solutions/local-pre-check': typeof SolutionsLocalPreCheckRoute
   '/ua/agro': typeof UaAgroRoute
   '/ua/cfo': typeof UaCfoRoute
   '/ua/logistics': typeof UaLogisticsRoute
@@ -262,6 +276,7 @@ export interface FileRoutesByFullPath {
   '/ua/insights/why-ai-agents-hit-corporate-wall': typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
   '/ua/solutions/executive-copilot': typeof UaSolutionsExecutiveCopilotRoute
   '/ua/solutions/legal-assistant': typeof UaSolutionsLegalAssistantRoute
+  '/ua/solutions/local-pre-check': typeof UaSolutionsLocalPreCheckRoute
   '/ua/insights/': typeof UaInsightsIndexRoute
 }
 export interface FileRoutesByTo {
@@ -281,6 +296,7 @@ export interface FileRoutesByTo {
   '/insights/why-ai-agents-hit-corporate-wall': typeof InsightsWhyAiAgentsHitCorporateWallRoute
   '/solutions/executive-copilot': typeof SolutionsExecutiveCopilotRoute
   '/solutions/legal-assistant': typeof SolutionsLegalAssistantRoute
+  '/solutions/local-pre-check': typeof SolutionsLocalPreCheckRoute
   '/ua/agro': typeof UaAgroRoute
   '/ua/cfo': typeof UaCfoRoute
   '/ua/logistics': typeof UaLogisticsRoute
@@ -298,6 +314,7 @@ export interface FileRoutesByTo {
   '/ua/insights/why-ai-agents-hit-corporate-wall': typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
   '/ua/solutions/executive-copilot': typeof UaSolutionsExecutiveCopilotRoute
   '/ua/solutions/legal-assistant': typeof UaSolutionsLegalAssistantRoute
+  '/ua/solutions/local-pre-check': typeof UaSolutionsLocalPreCheckRoute
   '/ua/insights': typeof UaInsightsIndexRoute
 }
 export interface FileRoutesById {
@@ -318,6 +335,7 @@ export interface FileRoutesById {
   '/insights/why-ai-agents-hit-corporate-wall': typeof InsightsWhyAiAgentsHitCorporateWallRoute
   '/solutions/executive-copilot': typeof SolutionsExecutiveCopilotRoute
   '/solutions/legal-assistant': typeof SolutionsLegalAssistantRoute
+  '/solutions/local-pre-check': typeof SolutionsLocalPreCheckRoute
   '/ua/agro': typeof UaAgroRoute
   '/ua/cfo': typeof UaCfoRoute
   '/ua/logistics': typeof UaLogisticsRoute
@@ -335,6 +353,7 @@ export interface FileRoutesById {
   '/ua/insights/why-ai-agents-hit-corporate-wall': typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
   '/ua/solutions/executive-copilot': typeof UaSolutionsExecutiveCopilotRoute
   '/ua/solutions/legal-assistant': typeof UaSolutionsLegalAssistantRoute
+  '/ua/solutions/local-pre-check': typeof UaSolutionsLocalPreCheckRoute
   '/ua/insights/': typeof UaInsightsIndexRoute
 }
 export interface FileRouteTypes {
@@ -356,6 +375,7 @@ export interface FileRouteTypes {
     | '/insights/why-ai-agents-hit-corporate-wall'
     | '/solutions/executive-copilot'
     | '/solutions/legal-assistant'
+    | '/solutions/local-pre-check'
     | '/ua/agro'
     | '/ua/cfo'
     | '/ua/logistics'
@@ -373,6 +393,7 @@ export interface FileRouteTypes {
     | '/ua/insights/why-ai-agents-hit-corporate-wall'
     | '/ua/solutions/executive-copilot'
     | '/ua/solutions/legal-assistant'
+    | '/ua/solutions/local-pre-check'
     | '/ua/insights/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -392,6 +413,7 @@ export interface FileRouteTypes {
     | '/insights/why-ai-agents-hit-corporate-wall'
     | '/solutions/executive-copilot'
     | '/solutions/legal-assistant'
+    | '/solutions/local-pre-check'
     | '/ua/agro'
     | '/ua/cfo'
     | '/ua/logistics'
@@ -409,6 +431,7 @@ export interface FileRouteTypes {
     | '/ua/insights/why-ai-agents-hit-corporate-wall'
     | '/ua/solutions/executive-copilot'
     | '/ua/solutions/legal-assistant'
+    | '/ua/solutions/local-pre-check'
     | '/ua/insights'
   id:
     | '__root__'
@@ -428,6 +451,7 @@ export interface FileRouteTypes {
     | '/insights/why-ai-agents-hit-corporate-wall'
     | '/solutions/executive-copilot'
     | '/solutions/legal-assistant'
+    | '/solutions/local-pre-check'
     | '/ua/agro'
     | '/ua/cfo'
     | '/ua/logistics'
@@ -445,6 +469,7 @@ export interface FileRouteTypes {
     | '/ua/insights/why-ai-agents-hit-corporate-wall'
     | '/ua/solutions/executive-copilot'
     | '/ua/solutions/legal-assistant'
+    | '/ua/solutions/local-pre-check'
     | '/ua/insights/'
   fileRoutesById: FileRoutesById
 }
@@ -465,6 +490,7 @@ export interface RootRouteChildren {
   InsightsWhyAiAgentsHitCorporateWallRoute: typeof InsightsWhyAiAgentsHitCorporateWallRoute
   SolutionsExecutiveCopilotRoute: typeof SolutionsExecutiveCopilotRoute
   SolutionsLegalAssistantRoute: typeof SolutionsLegalAssistantRoute
+  SolutionsLocalPreCheckRoute: typeof SolutionsLocalPreCheckRoute
   UaAgroRoute: typeof UaAgroRoute
   UaCfoRoute: typeof UaCfoRoute
   UaLogisticsRoute: typeof UaLogisticsRoute
@@ -482,6 +508,7 @@ export interface RootRouteChildren {
   UaInsightsWhyAiAgentsHitCorporateWallRoute: typeof UaInsightsWhyAiAgentsHitCorporateWallRoute
   UaSolutionsExecutiveCopilotRoute: typeof UaSolutionsExecutiveCopilotRoute
   UaSolutionsLegalAssistantRoute: typeof UaSolutionsLegalAssistantRoute
+  UaSolutionsLocalPreCheckRoute: typeof UaSolutionsLocalPreCheckRoute
   UaInsightsIndexRoute: typeof UaInsightsIndexRoute
 }
 
@@ -606,6 +633,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SolutionsLegalAssistantRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/solutions/local-pre-check': {
+      id: '/solutions/local-pre-check'
+      path: '/solutions/local-pre-check'
+      fullPath: '/solutions/local-pre-check'
+      preLoaderRoute: typeof SolutionsLocalPreCheckRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ua/': {
       id: '/ua/'
       path: '/ua'
@@ -725,6 +759,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UaSolutionsLegalAssistantRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ua/solutions/local-pre-check': {
+      id: '/ua/solutions/local-pre-check'
+      path: '/ua/solutions/local-pre-check'
+      fullPath: '/ua/solutions/local-pre-check'
+      preLoaderRoute: typeof UaSolutionsLocalPreCheckRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -747,6 +788,7 @@ const rootRouteChildren: RootRouteChildren = {
     InsightsWhyAiAgentsHitCorporateWallRoute,
   SolutionsExecutiveCopilotRoute: SolutionsExecutiveCopilotRoute,
   SolutionsLegalAssistantRoute: SolutionsLegalAssistantRoute,
+  SolutionsLocalPreCheckRoute: SolutionsLocalPreCheckRoute,
   UaAgroRoute: UaAgroRoute,
   UaCfoRoute: UaCfoRoute,
   UaLogisticsRoute: UaLogisticsRoute,
@@ -767,6 +809,7 @@ const rootRouteChildren: RootRouteChildren = {
     UaInsightsWhyAiAgentsHitCorporateWallRoute,
   UaSolutionsExecutiveCopilotRoute: UaSolutionsExecutiveCopilotRoute,
   UaSolutionsLegalAssistantRoute: UaSolutionsLegalAssistantRoute,
+  UaSolutionsLocalPreCheckRoute: UaSolutionsLocalPreCheckRoute,
   UaInsightsIndexRoute: UaInsightsIndexRoute,
 }
 export const routeTree = rootRouteImport

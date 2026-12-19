@@ -2,7 +2,7 @@ export const SITE_ORIGIN = "https://sabirvault.com";
 
 export const PAGE_PATHS = [
   "/", "/insights", "/insights/frankenstein-syndrome", "/insights/taming-local-ai",
-  "/insights/claude-erp-retail-illusion", "/insights/barcode-scanner-warehouse-illusion", "/insights/why-ai-agents-hit-corporate-wall", "/insights/death-of-dashboards", "/solutions/executive-copilot", "/solutions/legal-assistant",
+  "/insights/claude-erp-retail-illusion", "/insights/barcode-scanner-warehouse-illusion", "/insights/why-ai-agents-hit-corporate-wall", "/insights/death-of-dashboards", "/solutions/executive-copilot", "/solutions/legal-assistant", "/solutions/local-pre-check",
   "/cfo", "/logistics", "/agro", "/memory", "/security-service", "/whitepaper", "/privacy",
 ] as const;
 
@@ -12,6 +12,7 @@ export type LocalizedPath = PagePath | UkrainianPath;
 export type Lang = "en" | "ua";
 
 const mirrors = {
+  "/solutions/local-pre-check": "/ua/solutions/local-pre-check",
   "/": "/ua",
   "/insights": "/ua/insights",
   "/insights/frankenstein-syndrome": "/ua/insights/frankenstein-syndrome",

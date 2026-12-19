@@ -162,6 +162,10 @@ SABIR VAULT — це суверенний програмно-апаратний 
 - 14-денний безкоштовний повнофункціональний локальний тест (On-Premise Pilot) на залізі замовника.
 - Можливість поставки готового попередньо налаштованого апаратного модуля (Mac Mini Box) у закритий кабінет.
 
+### Local preliminary reconciliation / Попередня локальна звірка
+- **https://sabirvault.com/solutions/local-pre-check**: Local Pre-Check for accountants and SMB. Preliminary reconciliation of exported files with exact arithmetic and a question list, processed locally without integrations. Not formal audit or tax advice.
+- **https://sabirvault.com/ua/solutions/local-pre-check**: Попередня локальна звірка для ФОП / МСБ. Точна арифметика й список питань до бухгалтера або юриста без інтеграцій та хмар. Не є офіційним аудитом чи податковою консультацією.
+
 ---
 
 *Last updated: November 2026*

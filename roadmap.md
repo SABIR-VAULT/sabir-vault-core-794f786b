@@ -57,3 +57,8 @@
 - [x] Build both language pages with all six sections and dedicated demo form
 - [x] Add bilingual navigation, metadata, sitemap dates and AI discovery entries
 - [x] Verify desktop/mobile layout, language switching and contact flow; save to repository
+
+## Local preliminary reconciliation solution
+- [ ] Create both localized pages with all brief sections and neutral synthetic preview
+- [ ] Add navigation, localized metadata, sitemap and llms entries
+- [ ] Connect consultation form to the existing Web3Forms flow and verify UI, language switching and submission states

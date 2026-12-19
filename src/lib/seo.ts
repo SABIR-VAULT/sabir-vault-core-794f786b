@@ -8,6 +8,10 @@ type PageSeo = {
 };
 
 export const PAGE_SEO: Record<PagePath, PageSeo> = {
+  "/solutions/local-pre-check": {
+    title: { en: "Local Pre-Check for Accountants & SMB | SABIR VAULT", ua: "Локальна попередня звірка для ФОП / МСБ | SABIR VAULT" },
+    description: { en: "Preliminary local reconciliation of statements, contracts and primary documents. Exact arithmetic, a timeline and questions for your accountant or lawyer, without cloud integrations.", ua: "Попередня локальна звірка виписок, договорів та первинки. Точна арифметика, таймлайн і список питань до бухгалтера або юриста без хмарних інтеграцій." },
+  },
   "/": {
     title: { en: "SABIR VAULT — Air-Gapped Corporate Forensics", ua: "SABIR VAULT — Автономний корпоративний форензік" },
     description: {
