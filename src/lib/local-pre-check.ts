@@ -5,24 +5,24 @@ export const preCheckCopy = {
     "ua": "100% ЛОКАЛЬНО · БЕЗ ІНТЕГРАЦІЙ · ТОЧНА АРИФМЕТИКА"
   },
   "headline": {
-    "en": "Protect your capital before you hand over, sell, or get inspected.",
-    "ua": "Захистіть капітал до передачі справ, продажу бізнесу чи перевірки."
+    "en": "Protect your capital before a handover, sale, or tax inspection.",
+    "ua": "Захистіть капітал до передачі справ, продажу бізнесу чи податкової перевірки."
   },
   "subheadline": {
-    "en": "Built for business owners, executives, lawyers, and accounting leads with a high cost of error. Drop your document folder into an isolated local contour. Get a single anomaly traffic light, timeline, and evidence-backed question list in 24–48 hours. Keep your money protected, avoid silent blind spots, and sleep calmly with zero cloud exposure.",
-    "ua": "Для власників бізнесу, керівників, юристів і керівників аутсорс-бухгалтерій, де ціна помилки занадто висока. Скиньте папку документів у закритий локальний контур. За 24–48 годин отримаєте єдиний світлофор аномалій, таймлайн і доказовий список питань. Не втрачайте гроші у сліпих зонах і спіть спокійно без страху зливу бази у хмару."
+    "en": "Built for business owners, executives, lawyers, and accounting leads when the cost of error is too high. Drop your document folder into an isolated local workspace and get a unified anomaly traffic light, timeline, and evidence-backed question list in 24–48 hours—with zero cloud exposure.",
+    "ua": "Для власників бізнесу, керівників, юристів і керівників бухгалтерських команд, коли ціна помилки занадто висока. Передайте папку документів в ізольоване локальне середовище й за 24–48 годин отримайте єдиний світлофор аномалій, таймлайн і доказовий список питань без хмарних сервісів."
   },
   "micro": {
-    "en": "ON-PREMISE ONLY · ZERO INTEGRATIONS · DECIMAL ARITHMETIC · SINGLE TRAFFIC LIGHT",
-    "ua": "ЛИШЕ ЛОКАЛЬНО · БЕЗ ІНТЕГРАЦІЙ · ТОЧНА АРИФМЕТИКА · ЄДИНИЙ СВІТЛОФОР"
+    "en": "ON-PREMISE ONLY · DECIMAL ARITHMETIC · SHA-256 EVIDENCE TRAIL · SINGLE TRAFFIC LIGHT",
+    "ua": "ЛИШЕ ЛОКАЛЬНО · ТОЧНА АРИФМЕТИКА · СЛІД ДОКАЗІВ SHA-256 · ЄДИНИЙ СВІТЛОФОР"
   },
   "headlineStart": {
-    "en": "Protect your capital before you hand over, ",
+    "en": "Protect your capital before a handover, ",
     "ua": "Захистіть капітал до передачі справ, "
   },
   "headlineAccent": {
-    "en": "sell, or get inspected.",
-    "ua": "продажу бізнесу чи перевірки."
+    "en": "sale, or tax inspection.",
+    "ua": "продажу бізнесу чи податкової перевірки."
   },
   "primary": {
     "en": "Book a Consultation",
@@ -59,8 +59,8 @@ export const preCheckCopy = {
         "ua": "Корпоративні та сімейні спори (для юристів)"
       },
       "body": {
-        "en": "For lawyers handling corporate or family disputes: review statements for an evening and spot hidden outflows with exact file and date links.",
-        "ua": "Для практикуючих юристів: розберіть виписки по справі та знайдіть приховане виведення активів із точними посиланнями на файли та дати."
+        "en": "For lawyers handling corporate or family disputes: review statements in a single evening and spot hidden outflows with exact file and date links.",
+        "ua": "Для практикуючих юристів: розберіть виписки у справі за один вечір і знайдіть приховане виведення активів із точними посиланнями на файли та дати."
       }
     },
     {
@@ -69,8 +69,8 @@ export const preCheckCopy = {
         "ua": "Спокій і нуль витоків у хмару"
       },
       "body": {
-        "en": "Stop risking sensitive banking records inside public AI chats. Everything runs 100% locally in a closed contour: your capital and nerves stay protected.",
-        "ua": "Припиніть ризикувати банківськими виписками в публічних ШІ-чатах. Усе працює 100% локально у закритому контурі: капітал і нерви під захистом."
+        "en": "Stop risking sensitive banking records inside public AI chats. Everything runs 100% locally in a closed local environment—keeping your capital and peace of mind protected.",
+        "ua": "Припиніть ризикувати банківськими виписками в публічних ШІ-чатах. Усе працює 100% локально в закритому локальному середовищі, захищаючи ваш капітал і спокій."
       }
     }
   ],
@@ -81,8 +81,8 @@ export const preCheckCopy = {
         "ua": "Єдиний світлофор аномалій"
       },
       "body": {
-        "en": "Drop the exported folder in; the engine flags anomalies autonomously without connecting to bank APIs, ERP, or the cloud.",
-        "ua": "Просто передаєте папку з вивантаженнями, і система сама ловить аномалії без підключення до банків, ERP чи хмари."
+        "en": "Drop in your exported folder; the engine flags anomalies autonomously with zero bank API, ERP, or cloud connections.",
+        "ua": "Передайте папку з вивантаженими файлами; система самостійно позначить аномалії без підключення до банківських API, ERP чи хмарних сервісів."
       }
     },
     {
@@ -114,14 +114,14 @@ export const preCheckCopy = {
       },
       "bullets": {
         "en": [
-          "Invalid requisites (IBAN, tax IDs) are quarantined instead of silently dropped.",
+          "Invalid banking & tax identifiers (IBAN, tax IDs) are quarantined instead of silently dropped.",
           "Missing amounts, missing dates, and unreadable scans are flagged clearly.",
           "Nearby numeric noise (area, phone numbers, cadastral IDs) is not confused with payment totals.",
           "Risky wording in contractor agreements is surfaced for review.",
           "Exact duplicate files do not double-count income."
         ],
         "ua": [
-          "Некоректні реквізити (український IBAN, ЄДРПОУ, РНОКПП) відправляються в карантин, а не губляться.",
+          "Некоректні банківські та податкові ідентифікатори (український IBAN, ЄДРПОУ, РНОКПП) відправляються в карантин, а не губляться.",
           "Відсутня сума, дата або нечитабельні скани позначаються як такі, що потребують перевірки.",
           "Шум поруч із сумою (площа, кадастровий номер, телефон) не плутається з платежем.",
           "Ризикові формулювання в договорах (наприклад, ознаки трудових відносин у договорі з ФОП).",
@@ -137,12 +137,12 @@ export const preCheckCopy = {
       "bullets": {
         "en": [
           "Period-boundary splits: sale happened in one quarter or year, payout arrived in the next.",
-          "Potential understatement due to bank acquiring fees.",
+          "Potential revenue understatement due to bank acquiring fees.",
           "Unmatched items: receipts without a corresponding payout in the uploaded files, or vice versa (with a note to check batch payouts)."
         ],
         "ua": [
           "Стик кварталів і років: продаж відбувся в одному періоді, а кошти надійшли в іншому.",
-          "Можливе заниження суми на комісію банку.",
+          "Можливе заниження доходу через комісію банку за еквайринг.",
           "Операції без пари: чек є без зарахування у файлах або навпаки (з підказкою уточнити пакетну виплату)."
         ]
       }
@@ -156,21 +156,21 @@ export const preCheckCopy = {
         "en": [
           "Tax invoice & primary pack reconciliation: chain completeness, exact VAT arithmetic (net + VAT = gross), first-event timing, duplicate SHA-256 detection, and mixed-currency blocking (e.g., UAH + EUR).",
           "E-Invoice ready (2027 pilot, XRechnung, KSeF): replaces the invoice + act pair without false missing-act alerts while flagging cross-period gaps (IFRS 15).",
-          "FOP/entity linkage criteria (2028 draft, UA): flags RED only when 2+ of 4 criteria match and tax gap is ≥10% (single match stays neutral).",
+          "Sole-proprietor (FOP) & entity linkage criteria (2028 draft, UA): flags RED only when 2+ of 4 criteria match and tax gap is ≥10% (single match stays neutral).",
           "Evidence Trail: every report records the active rule profile, revision date, and source file SHA-256 hashes."
         ],
         "ua": [
           "Звірка пакета під ПН / розблокування: повнота ланцюжка, арифметика ПДВ (база + ПДВ = разом), правило першої події, дублі SHA-256 та блокування змішаних валют (напр., UAH + EUR).",
           "Підтримка е-інвойсу (пілот 2027, XRechnung, KSeF): замінює пару «рахунок + акт» без хибної тривоги, але фіксує міжперіодний розрив (МСФЗ 15).",
-          "Критерії пов'язаності ФОП (орієнтир 2028): сигнал RED лише при збігу 2+ ознак із 4 і податковому розриві ≥10% (одиничний збіг — нейтральна примітка).",
+          "Критерії пов'язаності фізичних осіб-підприємців (ФОП) та компаній (проєкт 2028, Україна): сигнал RED лише при збігу 2+ ознак із 4 і податковому розриві ≥10% (одиничний збіг — нейтральна примітка).",
           "Слід доказів (Evidence Trail): кожен звіт фіксує профіль правил, дату редакції та SHA-256 вихідних файлів."
         ]
       }
     }
   ],
   "coreBadge": {
-    "en": "Built into the core · Zero integrations",
-    "ua": "Працює в ядрі · Без інтеграцій"
+    "en": "Core Engine · 21 Detectors · Zero Integrations",
+    "ua": "Ядро системи · 21 детектор · Без інтеграцій"
   },
   "coreIntro": {
     "en": "No bank APIs, ERP plugins, or manual setup. Drop the exported files in, and the engine flags anomalies automatically inside a single traffic-light view.",
@@ -199,8 +199,8 @@ export const preCheckCopy = {
     },
     {
       "title": {
-        "en": "Family & Property Disputes (Lawyer Contour)",
-        "ua": "Сімейні та майнові спори (контур під адвоката)"
+        "en": "Family & Property Disputes (Attorney Mode)",
+        "ua": "Сімейні та майнові спори (режим для адвоката)"
       },
       "body": {
         "en": "pre-dispute asset transfers, credit spikes, account closures, income-to-spending gaps.",
@@ -209,8 +209,8 @@ export const preCheckCopy = {
     }
   ],
   "honest": {
-    "en": "No firm, including the Big 4, guarantees the complete absence of hidden issues. We do not issue a \"clean certificate\" or tax conclusions. We deliver coverage of the submitted files, exact Decimal arithmetic, and documented findings processed strictly locally. Flexible launch formats: we can start with a test run on synthetic or anonymized samples, deploy the system directly on your own server or local machine so files never leave your perimeter, or process exported files locally under full confidentiality. Ukraine rules work out of the box; international cases (DE, PL, CY, CH, US, UK, etc.) support multi-currency, VAT arithmetic, e-invoice (XRechnung/KSeF), and strict Zero-Match isolation so local rules never mix.",
-    "ua": "Жодна аудиторська компанія, включно з Big 4, не дає гарантії повної відсутності прихованих проблем. Ми не видаємо «сертифікат чистоти» і не робимо податкових висновків. Ми даємо покриття переданих файлів, прозору арифметику (Decimal) та зафіксовані знахідки, оброблені суворо локально. Формат роботи на ваш вибір: можемо почати з тестового прогону на синтетичних чи знеособлених даних, розгорнути систему безпосередньо на вашому сервері або локальному комп'ютері (файли не залишають ваш периметр) чи обробити вивантаження локально та конфіденційно. Правила України працюють «з коробки»; для міжнародних кейсів (DE, PL, CY, CH, US, UK тощо) працює мультивалютний режим, арифметика ПДВ, е-інвойс (XRechnung/KSeF) та правило Zero-Match (українські норми не застосовуються до іноземних компаній)."
+    "en": "No firm, including the Big 4, guarantees the complete absence of hidden issues. We do not issue a \"clean certificate\" or tax conclusions. We deliver coverage of the submitted files, exact Decimal arithmetic, and documented findings processed strictly locally. Flexible launch formats: we can start with a test run on synthetic or anonymized samples, deploy the system directly on your own server or local machine so files never leave your perimeter, or process exported files locally under full confidentiality. This is a preliminary local reconciliation, not a formal audit or tax opinion—final tax and legal decisions always remain with your accountant or counsel. Ukrainian tax & identifier rules work out of the box; international cases (DE, PL, CY, CH, US, UK, and 20+ more) support multi-currency isolation, VAT arithmetic, e-invoicing (XRechnung/KSeF), and strict Zero-Match separation so local rules never mix.",
+    "ua": "Жодна аудиторська компанія, включно з Big 4, не дає гарантії повної відсутності прихованих проблем. Ми не видаємо «сертифікат чистоти» і не робимо податкових висновків. Ми даємо покриття переданих файлів, прозору арифметику (Decimal) та зафіксовані знахідки, оброблені суворо локально. Формат роботи на ваш вибір: можемо почати з тестового прогону на синтетичних чи знеособлених даних, розгорнути систему безпосередньо на вашому сервері або локальному комп'ютері (файли не залишають ваш периметр) чи обробити вивантаження локально та конфіденційно. Це попередня локальна звірка, а не офіційний аудит чи податковий висновок. Остаточні податкові та юридичні рішення завжди залишаються за вашим бухгалтером або юристом. Українські податкові правила та правила перевірки ідентифікаторів працюють «з коробки»; міжнародні кейси (DE, PL, CY, CH, US, UK і ще понад 20 юрисдикцій) підтримують ізоляцію валют, арифметику ПДВ, електронні інвойси (XRechnung/KSeF) та суворе розмежування Zero-Match, щоб локальні правила не змішувалися."
   },
   "samples": [
     {
@@ -249,7 +249,7 @@ export const preCheckCopy = {
         "ua": "Е-інвойс (МСФЗ 15)"
       },
       "body": {
-        "en": "An e-invoice for 2,400 UAH was confirmed on 02.04 while performance occurred on 31.03. Which period should recognize the revenue?",
+        "en": "An e-invoice for 2,400 UAH was confirmed on 02.04 while performance occurred on 31.03. In which period should the revenue be recognized?",
         "ua": "Е-інвойс на 2 400 грн підтверджено 02.04, а фактичне виконання відбулося 31.03. У якому періоді слід визнати дохід?"
       }
     }
