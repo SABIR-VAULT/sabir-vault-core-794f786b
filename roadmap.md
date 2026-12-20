@@ -59,6 +59,11 @@
 - [x] Verify desktop/mobile layout, language switching and contact flow; save to repository
 
 ## Local preliminary reconciliation solution
-- [ ] Create both localized pages with all brief sections and neutral synthetic preview
-- [ ] Add navigation, localized metadata, sitemap and llms entries
-- [ ] Connect consultation form to the existing Web3Forms flow and verify UI, language switching and submission states
+- [x] Create both localized pages with all brief sections and neutral synthetic preview
+- [x] Add navigation, localized metadata, sitemap and llms entries
+- [x] Connect consultation form to the existing Web3Forms flow and verify UI, language switching and submission states
+
+## Local Pre-Check targeted follow-up
+- [x] Add bilingual VAT/e-invoice/entity-link card, renamed core card and jurisdiction sentence
+- [x] Add fourth synthetic e-invoice question and center consultation section/form
+- [x] Verify updated EN/UA layouts, form states and save all changes

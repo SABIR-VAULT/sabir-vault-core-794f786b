@@ -146,6 +146,26 @@ export const preCheckCopy = {
           "Операції без пари: чек є без зарахування у файлах або навпаки (з підказкою уточнити пакетну виплату)."
         ]
       }
+    },
+    {
+      "title": {
+        "en": "VAT Packs, E-Invoice (2027) & Entity Links",
+        "ua": "Пакетна звірка ПДВ, е-інвойс (2027) та пов'язаність ФОП"
+      },
+      "bullets": {
+        "en": [
+          "Tax invoice & primary pack reconciliation: chain completeness, exact VAT arithmetic (net + VAT = gross), first-event timing, duplicate SHA-256 detection, and mixed-currency blocking (e.g., UAH + EUR).",
+          "E-Invoice ready (2027 pilot, XRechnung, KSeF): replaces the invoice + act pair without false missing-act alerts while flagging cross-period gaps (IFRS 15).",
+          "FOP/entity linkage criteria (2028 draft, UA): flags RED only when 2+ of 4 criteria match and tax gap is ≥10% (single match stays neutral).",
+          "Evidence Trail: every report records the active rule profile, revision date, and source file SHA-256 hashes."
+        ],
+        "ua": [
+          "Звірка пакета під ПН / розблокування: повнота ланцюжка, арифметика ПДВ (база + ПДВ = разом), правило першої події, дублі SHA-256 та блокування змішаних валют (напр., UAH + EUR).",
+          "Підтримка е-інвойсу (пілот 2027, XRechnung, KSeF): замінює пару «рахунок + акт» без хибної тривоги, але фіксує міжперіодний розрив (МСФЗ 15).",
+          "Критерії пов'язаності ФОП (орієнтир 2028): сигнал RED лише при збігу 2+ ознак із 4 і податковому розриві ≥10% (одиничний збіг — нейтральна примітка).",
+          "Слід доказів (Evidence Trail): кожен звіт фіксує профіль правил, дату редакції та SHA-256 вихідних файлів."
+        ]
+      }
     }
   ],
   "coreBadge": {
@@ -159,8 +179,8 @@ export const preCheckCopy = {
   "core": [
     {
       "title": {
-        "en": "Anomaly & Scheme Locators",
-        "ua": "Базовий контроль схем і аномалій"
+        "en": "Core Scenarios & Anomalies",
+        "ua": "Базові сценарії та аномалії"
       },
       "body": {
         "en": "role conflicts, timeline inversions, proxy chains, unbacked debts, undervalued transfers, circular flows, split payments.",
@@ -189,8 +209,8 @@ export const preCheckCopy = {
     }
   ],
   "honest": {
-    "en": "No firm, including the Big 4, guarantees the complete absence of hidden issues. We do not issue a \"clean certificate\" or tax conclusions. We deliver coverage of the submitted files, exact Decimal arithmetic, and documented findings processed strictly locally. Flexible launch formats: we can start with a test run on synthetic or anonymized samples, deploy the system directly on your own server or local machine so files never leave your perimeter, or process exported files locally under full confidentiality.",
-    "ua": "Жодна аудиторська компанія, включно з Big 4, не дає гарантії повної відсутності прихованих проблем. Ми не видаємо «сертифікат чистоти» і не робимо податкових висновків. Ми даємо покриття переданих файлів, прозору арифметику (Decimal) та зафіксовані знахідки, оброблені суворо локально. Формат роботи на ваш вибір: можемо почати з тестового прогону на синтетичних чи знеособлених даних, розгорнути систему безпосередньо на вашому сервері або локальному комп'ютері (файли не залишають ваш периметр) чи обробити вивантаження локально та конфіденційно."
+    "en": "No firm, including the Big 4, guarantees the complete absence of hidden issues. We do not issue a \"clean certificate\" or tax conclusions. We deliver coverage of the submitted files, exact Decimal arithmetic, and documented findings processed strictly locally. Flexible launch formats: we can start with a test run on synthetic or anonymized samples, deploy the system directly on your own server or local machine so files never leave your perimeter, or process exported files locally under full confidentiality. Ukraine rules work out of the box; international cases (DE, PL, CY, CH, US, UK, etc.) support multi-currency, VAT arithmetic, e-invoice (XRechnung/KSeF), and strict Zero-Match isolation so local rules never mix.",
+    "ua": "Жодна аудиторська компанія, включно з Big 4, не дає гарантії повної відсутності прихованих проблем. Ми не видаємо «сертифікат чистоти» і не робимо податкових висновків. Ми даємо покриття переданих файлів, прозору арифметику (Decimal) та зафіксовані знахідки, оброблені суворо локально. Формат роботи на ваш вибір: можемо почати з тестового прогону на синтетичних чи знеособлених даних, розгорнути систему безпосередньо на вашому сервері або локальному комп'ютері (файли не залишають ваш периметр) чи обробити вивантаження локально та конфіденційно. Правила України працюють «з коробки»; для міжнародних кейсів (DE, PL, CY, CH, US, UK тощо) працює мультивалютний режим, арифметика ПДВ, е-інвойс (XRechnung/KSeF) та правило Zero-Match (українські норми не застосовуються до іноземних компаній)."
   },
   "samples": [
     {
@@ -221,6 +241,16 @@ export const preCheckCopy = {
       "body": {
         "en": "A receipt for 2,400 UAH has no separate matching payout in the submitted files. Could the payout be included in a batch transfer?",
         "ua": "Для чека на 2 400 грн у переданих файлах немає окремого відповідного зарахування. Чи могла ця виплата надійти у складі пакетного переказу?"
+      }
+    },
+    {
+      "tag": {
+        "en": "E-Invoice (IFRS 15)",
+        "ua": "Е-інвойс (МСФЗ 15)"
+      },
+      "body": {
+        "en": "An e-invoice for 2,400 UAH was confirmed on 02.04 while performance occurred on 31.03. Which period should recognize the revenue?",
+        "ua": "Е-інвойс на 2 400 грн підтверджено 02.04, а фактичне виконання відбулося 31.03. У якому періоді слід визнати дохід?"
       }
     }
   ],
