@@ -3,47 +3,48 @@ import { ShieldCheck, Mail, Database, Lock, Users, Scale, FileText, ArrowLeft } 
 import { useLang, bi, type Bi } from "@/lib/i18n";
 
 
-type Section = { icon: any; title: Bi; body: Bi };
+type Section = { icon: any; title: Bi; body: Bi; providers?: boolean };
 
 const SECTIONS: Section[] = [
   {
     icon: ShieldCheck,
     title: bi("1. Overview & Data Controller", "1. Огляд та контролер даних"),
     body: bi(
-      "SABIR VAULT (\"we\", \"us\") operates this website and enterprise inquiry channel. The data controller responsible for personal data collected through this site is SABIR VAULT, reachable at contact@sabirvault.com. This policy explains what we collect, why, and the rights you retain over your information.",
-      "SABIR VAULT (\"ми\") керує цим вебсайтом та каналом корпоративних запитів. Контролером персональних даних, зібраних через цей сайт, є SABIR VAULT (contact@sabirvault.com). Ця політика пояснює, які дані ми збираємо, з якою метою, та які права ви зберігаєте щодо своєї інформації."
+      "SABIR VAULT (\"we\", \"us\") operates this website on its main domain, its subdomains, and related inquiry channels, including direct contact via email at contact@sabirvault.com, Telegram at @sabirvault, or other communication channels you initiate. The data controller responsible for personal data collected through this site is SABIR VAULT, reachable at contact@sabirvault.com. This policy explains what we collect, why, and the rights you retain over your information.",
+      "SABIR VAULT (\"ми\") керує цим вебсайтом на основному домені, його піддоменами та пов’язаними каналами запитів, зокрема електронною поштою contact@sabirvault.com, у Telegram @sabirvault або через інші канали зв’язку, які ви обираєте. Контролером персональних даних, зібраних через цей сайт, є SABIR VAULT (contact@sabirvault.com). Ця політика пояснює, які дані ми збираємо, з якою метою, та які права ви зберігаєте щодо своєї інформації."
     ),
   },
   {
     icon: Database,
     title: bi("2. Information We Collect", "2. Які дані ми збираємо"),
     body: bi(
-      "Through our contact and pilot request forms we collect: Full Name, Company Name, Work Email, Phone Number, selected engagement model, and any free-text message you choose to send. We do not use tracking cookies or third-party advertising pixels on this website.",
-      "Через форми контакту та запиту пілоту ми збираємо: Повне ім'я, Назву компанії, Робочу пошту, Номер телефону, обрану модель співпраці та будь-яке повідомлення, надіслане у вільній формі. Ми не використовуємо трекінгові cookie або сторонні рекламні пікселі."
+      "Through our consultation, pilot request, and other website forms—or when you contact us directly via email, Telegram, or other messaging channels—we collect only the information you voluntarily provide, such as your Name, Telegram handle, Work Email, Phone Number, Company Name, selected engagement model or jurisdiction, and any message or volume note you send. Please do not submit confidential client documents or unredacted banking archives via public website forms or open messenger chats before a secure transfer or local deployment perimeter is agreed. We do not use tracking cookies or third-party advertising pixels on this website. We also record site usage through Lovable analytics: pages visited, referrers, country, browser, operating system, device type, time on page, page speed, errors, and clicks on buttons and links. It uses no cookies, stores nothing on your device, does not keep IP addresses, and does not identify visitors. Detailed data is kept for 90 days and daily summaries for a year. We record clicks and other actions for every visitor, unless your browser sends a Global Privacy Control signal. We count basic visit statistics for every visitor: pages visited, time on page, page speed and errors. This uses no cookies and does not identify you. Cloudflare Web Analytics also records page views, referrers, and performance metrics without cookies or local storage and without fingerprinting individuals. Our hosting provider sets one strictly necessary cookie. It makes sure every page you load comes from the same version of the site. It holds no information about you and expires within 7 days.",
+      "Через форми консультацій, заявки на пілот та інші форми сайту — або коли ви звертаєтеся безпосередньо електронною поштою, у Telegram чи інших месенджерах — ми збираємо лише добровільно надані відомості: ім’я, нік у Telegram, робочу пошту, номер телефону, назву компанії, обрану модель співпраці чи юрисдикцію, повідомлення або примітку про обсяг. Не надсилайте конфіденційні клієнтські документи або незаретушовані банківські архіви через публічні форми сайту чи відкриті чати до погодження захищеної передачі або локального периметра розгортання. Ми не використовуємо трекінгові cookie або сторонні рекламні пікселі. Ми також збираємо статистику через аналітику Lovable: відвідані сторінки, джерела переходів, країну, браузер, операційну систему, тип пристрою, час на сторінці, швидкість завантаження, помилки та натискання кнопок і посилань. Вона не використовує cookie, нічого не зберігає на вашому пристрої, не зберігає IP-адреси й не ідентифікує відвідувачів. Детальні дані зберігаються 90 днів, щоденні зведення — рік. Ми записуємо натискання та інші дії для всіх відвідувачів, якщо браузер не надсилає сигнал Global Privacy Control. Базова статистика відвідувань збирається для всіх: відвідані сторінки, час на сторінці, швидкість завантаження та помилки. Це не використовує cookie й не ідентифікує вас. Cloudflare Web Analytics також збирає перегляди сторінок, джерела переходів і показники швидкодії без cookie, локального сховища та цифрових відбитків відвідувачів. Наш постачальник хостингу встановлює один суворо необхідний cookie, щоб усі завантажені сторінки належали до тієї самої версії сайту. Він не містить інформації про вас і діє не довше 7 днів."
     ),
   },
   {
     icon: FileText,
-    title: bi("3. Purpose of Processing", "3. Мета обробки"),
+    title: bi("3. Purpose & Legal Basis", "3. Мета та правові підстави"),
     body: bi(
-      "Personal data is processed exclusively to (a) respond to your inquiry, (b) coordinate pilot projects and enterprise consulting engagements, (c) send contract or onboarding materials once you request them, and (d) satisfy legal and regulatory obligations. Legal basis: your consent and legitimate business interest under GDPR Art. 6(1)(a) and (f).",
-      "Персональні дані обробляються виключно для: (a) відповіді на ваш запит, (b) координації пілотних проєктів і корпоративного консалтингу, (c) надсилання договірних або онбординг-матеріалів на ваш запит, (d) виконання правових та регуляторних зобов'язань. Правова підстава: ваша згода та законний інтерес бізнесу згідно з ст. 6(1)(a) та (f) GDPR."
+      "Personal data is processed exclusively to (a) respond to your inquiry, (b) coordinate pilot projects and enterprise consulting engagements, (c) send contract or onboarding materials once you request them, and (d) satisfy legal and regulatory obligations. Legal basis: your consent, pre-contractual steps at your request, and legitimate business interest under GDPR Art. 6(1)(a), (b), and (f). Inquiry records are retained only as long as needed to respond or coordinate a pilot (and for up to 12 months if no engagement follows), unless earlier deletion is requested.",
+      "Персональні дані обробляються виключно для: (a) відповіді на ваш запит, (b) координації пілотних проєктів і корпоративного консалтингу, (c) надсилання договірних або онбординг-матеріалів на ваш запит, (d) виконання правових та регуляторних зобов'язань. Правові підстави: ваша згода, переддоговірні дії на ваш запит та законний інтерес бізнесу згідно зі ст. 6(1)(a), (b) та (f) GDPR. Записи запитів зберігаються лише стільки, скільки потрібно для відповіді або координації пілоту (до 12 місяців, якщо співпраця не розпочалася), якщо ви не попросите видалити їх раніше."
     ),
   },
   {
     icon: Lock,
-    title: bi("4. Data Security & Encryption Standards", "4. Безпека даних та шифрування"),
+    title: bi("4. Data Security & Local Perimeter", "4. Безпека даних та локальний периметр"),
     body: bi(
-      "All form submissions are transmitted over TLS 1.2+. Stored inquiry data is encrypted at rest with AES-256, access is limited to authorized personnel under least-privilege controls, and audit logs are retained for accountability. Client document archives processed under a pilot or engagement remain within your chosen deployment perimeter (on-premise or air-gapped appliance) and are never uploaded to public cloud services.",
-      "Усі надіслані форми передаються через TLS 1.2+. Дані запитів зберігаються з шифруванням AES-256, доступ обмежений уповноваженим персоналом за принципом мінімальних привілеїв, а журнали аудиту зберігаються для підзвітності. Клієнтські архіви документів, оброблені під час пілоту, залишаються в межах обраного вами периметра (on-premise чи ізольований апаратний модуль) і ніколи не передаються у публічні хмари."
+      "All website form submissions are transmitted over TLS 1.2+, with access restricted to authorized personnel. Client document archives processed during a pilot or engagement remain strictly within the agreed local or on-premise deployment perimeter (with AES-256 vault encryption available for stored local databases) and are never uploaded to public cloud AI services.",
+      "Усі форми сайту передаються через TLS 1.2+, а доступ обмежений уповноваженим персоналом. Клієнтські архіви документів, оброблені під час пілоту або співпраці, залишаються суворо в погодженому локальному чи on-premise периметрі (для збережених локальних баз доступне шифрування сховища AES-256) і ніколи не завантажуються до публічних хмарних ШІ-сервісів."
     ),
   },
   {
+    providers: true,
     icon: Users,
     title: bi("5. Third-Party Sharing", "5. Передача третім сторонам"),
     body: bi(
-      "We do NOT sell, rent, or otherwise commercialize personal data. Limited processors (email delivery, inquiry form intake via Web3Forms) act strictly on our behalf under data-processing agreements. Data may be disclosed only when required by binding law, regulatory order, or to protect the rights and safety of SABIR VAULT and its clients.",
-      "Ми НЕ продаємо, не здаємо в оренду та не комерціалізуємо персональні дані. Обмежене коло процесорів (доставка email, прийом форм через Web3Forms) діє виключно від нашого імені за угодами про обробку даних. Розкриття можливе лише на вимогу закону, регуляторного припису або для захисту прав і безпеки SABIR VAULT та його клієнтів."
+      "We do NOT sell, rent, or otherwise commercialize personal data. Limited technical providers (such as form intake via Web3Forms, email delivery, and messaging platforms like Telegram if you choose to contact us there) process your inquiry details strictly to deliver communications under their respective security and privacy terms. Data may be disclosed only when required by binding law, regulatory order, or to protect the rights and safety of SABIR VAULT and its clients. Web3Forms receives the details submitted through our forms to deliver them to us; email and messaging providers receive the communications you send through their services. Google Fonts receives your IP address, requested font URL, browser headers, and referring page when fonts load; its API does not set cookies or use this data for targeted advertising.",
+      "Ми НЕ продаємо, не здаємо в оренду та не комерціалізуємо персональні дані. Обмежене коло технічних постачальників (зокрема прийом форм через Web3Forms, доставка email і месенджери на кшталт Telegram, якщо ви обираєте цей канал) обробляє відомості вашого запиту для доставки повідомлень відповідно до власних умов безпеки та конфіденційності. Розкриття можливе лише на вимогу закону, регуляторного припису або для захисту прав і безпеки SABIR VAULT та його клієнтів."
     ),
   },
   {
@@ -106,8 +107,8 @@ export default function PrivacyPage() {
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground">
           {t(
             bi(
-              "This policy describes how SABIR VAULT handles personal data submitted through our enterprise inquiry and pilot request forms.",
-              "Ця політика описує, як SABIR VAULT обробляє персональні дані, надіслані через корпоративні форми запитів та заявки на пілот."
+              "This policy covers personal data handled on our main domain and subdomains, through all website forms, and through direct email, Telegram, or other messaging inquiries.",
+              "Ця політика охоплює персональні дані на основному домені та піддоменах, у всіх формах сайту та в прямих зверненнях електронною поштою, у Telegram чи інших месенджерах."
             )
           )}
         </p>
@@ -142,6 +143,9 @@ export default function PrivacyPage() {
                     </h2>
                     <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                       {t(s.body)}
+                      {s.providers && <> {t(bi("Lovable collects this data for us. ", "Lovable збирає ці дані для нас. "))}<a href="https://lovable.dev/privacy" className="text-[#38bdf8] hover:underline">{t(bi("Lovable’s privacy policy", "Політика конфіденційності Lovable"))}</a>{t(bi(" explains how it handles it. Provider documentation: ", " пояснює, як ці дані обробляються. Документація постачальників: "))}{[
+                        ["Web3Forms", "https://web3forms.com/privacy"], ["Telegram", "https://telegram.org/privacy?lang=en"], ["Cloudflare", "https://www.cloudflare.com/web-analytics/"], ["Google Fonts", "https://developers.google.com/fonts/faq/privacy"],
+                      ].map(([name, href]) => <a key={name} href={href} className="mr-2 text-[#38bdf8] hover:underline">{name}</a>)}</>}
                     </p>
                   </div>
                 </div>

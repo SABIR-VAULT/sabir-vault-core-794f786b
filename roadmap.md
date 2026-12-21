@@ -67,3 +67,8 @@
 - [x] Add bilingual VAT/e-invoice/entity-link card, renamed core card and jurisdiction sentence
 - [x] Add fourth synthetic e-invoice question and center consultation section/form
 - [x] Verify updated EN/UA layouts, form states and save all changes
+
+## Privacy scope and Ukrainian copy sync
+- [x] Update EN/UA privacy scope, collection, legal basis, retention, security and provider disclosures without restyling
+- [x] Synchronize Ukrainian Local Pre-Check wording while preserving English
+- [x] Verify both pages on desktop/mobile and save changes

@@ -10,7 +10,7 @@ export const preCheckCopy = {
   },
   "subheadline": {
     "en": "Built for business owners, executives, lawyers, and accounting leads when the cost of error is too high. Drop your document folder into an isolated local workspace and get a unified anomaly traffic light, timeline, and evidence-backed question list in 24–48 hours—with zero cloud exposure.",
-    "ua": "Для власників бізнесу, керівників, юристів і керівників бухгалтерських команд, коли ціна помилки занадто висока. Передайте папку документів в ізольоване локальне середовище й за 24–48 годин отримайте єдиний світлофор аномалій, таймлайн і доказовий список питань без хмарних сервісів."
+    "ua": "Для власників бізнесу, керівників, юристів і керівників бухгалтерських команд, коли ціна помилки занадто висока. Передайте папку документів в ізольоване локальне середовище й за 24–48 годин отримайте єдиний світлофор аномалій, таймлайн і доказовий список питань без ризику витоку даних у хмару."
   },
   "micro": {
     "en": "ON-PREMISE ONLY · DECIMAL ARITHMETIC · SHA-256 EVIDENCE TRAIL · SINGLE TRAFFIC LIGHT",
@@ -70,7 +70,7 @@ export const preCheckCopy = {
       },
       "body": {
         "en": "Stop risking sensitive banking records inside public AI chats. Everything runs 100% locally in a closed local environment—keeping your capital and peace of mind protected.",
-        "ua": "Припиніть ризикувати банківськими виписками в публічних ШІ-чатах. Усе працює 100% локально в закритому локальному середовищі, захищаючи ваш капітал і спокій."
+        "ua": "Припиніть ризикувати банківськими виписками в публічних ШІ-чатах. Усе працює 100% локально в закритому локальному середовищі, капітал і ваш спокій під захистом."
       }
     }
   ],
@@ -170,7 +170,7 @@ export const preCheckCopy = {
   ],
   "coreBadge": {
     "en": "Core Engine · 21 Detectors · Zero Integrations",
-    "ua": "Ядро системи · 21 детектор · Без інтеграцій"
+    "ua": "Ядро · 21 детектор · Без інтеграцій"
   },
   "coreIntro": {
     "en": "No bank APIs, ERP plugins, or manual setup. Drop the exported files in, and the engine flags anomalies automatically inside a single traffic-light view.",
