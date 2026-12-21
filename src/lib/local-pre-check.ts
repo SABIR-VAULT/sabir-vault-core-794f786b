@@ -109,8 +109,8 @@ export const preCheckCopy = {
   "baseline": [
     {
       "title": {
-        "en": "Bank Statements, Contracts & Primary Docs",
-        "ua": "Виписки, договори та первинка"
+        "en": "Bank Statements, Contracts\n& Primary Docs",
+        "ua": "Виписки, договори\nта первинка"
       },
       "bullets": {
         "en": [
@@ -131,8 +131,8 @@ export const preCheckCopy = {
     },
     {
       "title": {
-        "en": "Card Payments & Acquiring",
-        "ua": "Оплати карткою та еквайринг"
+        "en": "Card Payments\n& Acquiring",
+        "ua": "Оплати карткою\nта еквайринг"
       },
       "bullets": {
         "en": [
@@ -151,8 +151,8 @@ export const preCheckCopy = {
     },
     {
       "title": {
-        "en": "VAT Packs, E-Invoice (2027) & Entity Links",
-        "ua": "Пакетна звірка ПДВ, е-інвойс (2027) та пов'язаність ФОП"
+        "en": "VAT Packs, E-Invoice (2027)\n& Entity Links",
+        "ua": "Пакетна звірка ПДВ, е-інвойс\n(2027) та пов'язаність ФОП"
       },
       "bullets": {
         "en": [
